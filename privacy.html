@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · ACE</title>
+  <meta name="description" content="How the ACE app handles your data: everything stays on your phone.">
+  <meta name="theme-color" content="#121019">
+  <meta property="og:title" content="ACE: your quiet personal assistant for Android">
+  <meta property="og:description" content="Tasks, deadlines, reminders, a floating bubble, offline &quot;Hey Ace&quot; and a gentle block screen. Your data stays on your phone.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/orb.svg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply the saved theme before paint, so there's no flash.
+    (function () {
+      var t = localStorage.getItem("ace-theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <nav class="container nav" aria-label="Main">
+    <a class="logo" href="./" aria-label="ACE home">
+      <img src="assets/img/orb.svg" alt="" width="34" height="34">
+      <span class="brand-font">ACE</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="./#features">Features</a></li>
+      <li><a href="./#try">Try it</a></li>
+      <li><a href="./#stats">Stats</a></li>
+      <li><a href="./#pricing">Pricing</a></li>
+      <li><a href="./#news">News</a></li>
+      <li><a href="./#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-small" href="./#get">Get ACE</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch light or dark theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="legal">
+  <div class="container legal-grid">
+    <aside class="toc" aria-label="On this page">
+      <h4>On this page</h4>
+      <ol>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#data">What ACE stores</a></li>
+        <li><a href="#permissions">Permissions</a></li>
+        <li><a href="#voice">Voice and microphone</a></li>
+        <li><a href="#sharing">Sharing</a></li>
+        <li><a href="#purchases">Purchases</a></li>
+        <li><a href="#backup">Backups and deletion</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#rights">Your choices</a></li>
+        <li><a href="#website">This website</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </aside>
+    <article class="legal-body">
+      <span class="eyebrow">Legal</span>
+      <h1>Privacy policy</h1>
+      <p class="muted">Effective 14 December 2026 · Applies to the ACE app for Android and this website</p>
+
+      <div class="summary-box" id="summary">
+        <b>The short version</b>
+        <ul>
+          <li>ACE stores your tasks, deadlines, events, stats and settings <b>only on your phone</b>.</li>
+          <li>We have no servers and no user accounts. We <b>don't collect, upload, sell or share</b> your personal data.</li>
+          <li>Voice commands and "Hey Ace" are processed <b>on the device</b>. Audio is never recorded or stored.</li>
+          <li>There are <b>no ads, no analytics and no tracking</b> in the app.</li>
+          <li>Every permission is optional, and you can turn it off at any time in your phone's settings.</li>
+          <li>Purchases are handled by <b>Google Play</b>, not by us.</li>
+        </ul>
+      </div>
+
+      <h2 id="who">1. Who we are</h2>
+      <p>ACE ("Artificial Compute Executive") is a personal assistant app for Android made by SolDev ("we", "us"). If you have any question about this policy, write to <a href="mailto:soldev.support@gmail.com">soldev.support@gmail.com</a>.</p>
+
+      <h2 id="data">2. What ACE stores, and where</h2>
+      <p>To work, ACE keeps the following in a private database inside the app on your phone. Other apps can't read it, and it is never sent to us.</p>
+      <ul>
+        <li><b>Your items:</b> tasks, deadlines and events you add, with their titles, dates, times, notes, reminder settings, whether they're done, and which calendar (My or Work) they belong to.</li>
+        <li><b>Activity for Stats:</b> when items were added and completed, so ACE can show your productivity ring, bars and streak.</li>
+        <li><b>Whiteboard history:</b> recent things you typed or said to ACE and its replies, so you can look back when you ask for history.</li>
+        <li><b>Settings:</b> theme, Sleep state, app time limits, the apps on your block list, chosen calendars and similar preferences.</li>
+        <li><b>Phone-use answers:</b> when you ask about screen time, app time or steps, ACE reads those numbers from Android at that moment to answer you. It may keep small daily totals on the phone so it can answer questions about past days.</li>
+      </ul>
+      <p>We don't receive any of this. We have no way to see your tasks, your calendar, your screen time or anything else you do in ACE.</p>
+
+      <h2 id="permissions">3. Permissions and why ACE asks for them</h2>
+      <p>Each feature needs a specific Android permission. ACE explains each one before Android asks, and you can say no. If you do, only that feature stops working.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Permission</th><th>What it's used for</th></tr></thead>
+          <tbody>
+            <tr><td>Notifications</td><td>Showing reminders with Done and Ignore buttons.</td></tr>
+            <tr><td>Alarms and reminders (exact alarms)</td><td>Making reminders and deadline alarms fire on the minute.</td></tr>
+            <tr><td>Full-screen notifications</td><td>Showing the 10-minute deadline alarm over the lock screen.</td></tr>
+            <tr><td>Display over other apps</td><td>The floating bubble, the whiteboard, the block screen and the deadline alarm.</td></tr>
+            <tr><td>Microphone</td><td>Voice commands and the "Hey Ace" wake word. See <a href="#voice">Voice and microphone</a>.</td></tr>
+            <tr><td>Usage access</td><td>Answering screen-time questions and knowing when an app's time limit is reached, so the block screen can appear.</td></tr>
+            <tr><td>List of installed apps</td><td>Letting you search for and pick the apps you want to limit, and naming apps in screen-time answers.</td></tr>
+            <tr><td>Calendar (read and write)</td><td>Two-way sync between ACE and the My and Work calendars you choose. ACE only touches the calendars you pick.</td></tr>
+            <tr><td>Physical activity and Health Connect (steps)</td><td>Answering questions like "steps last week". ACE only reads step counts.</td></tr>
+            <tr><td>Run at startup, foreground service, wake lock, vibrate</td><td>Restoring reminders after a restart, keeping the bubble and "Hey Ace" ready, and making alarms ring and vibrate.</td></tr>
+            <tr><td>Ignore battery optimisation</td><td>Stopping some phones from closing ACE in the background, which would make reminders late.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The version of ACE on Google Play does not use Accessibility services and does not read your browsing history or the content of other apps.</p>
+
+      <h2 id="voice">4. Voice and microphone</h2>
+      <ul>
+        <li>The microphone is used only when you tap the mic, or while "Hey Ace" is switched on.</li>
+        <li>"Hey Ace" uses a small speech model built into the app. It listens only for that phrase, only while the screen is on, ACE is awake and the whiteboard is closed. Android shows its microphone indicator whenever this is active.</li>
+        <li>Speech is turned into text on your phone. Audio is not recorded, saved or sent anywhere, by us or by ACE.</li>
+        <li>You can turn "Hey Ace" off in ACE's settings, or remove microphone access in Android settings, at any time.</li>
+      </ul>
+
+      <h2 id="sharing">5. Sharing</h2>
+      <p>We don't sell, rent or share your personal data, because we never receive it. ACE contains no advertising SDKs, analytics SDKs or third-party trackers.</p>
+      <p>Data only leaves ACE when you ask it to:</p>
+      <ul>
+        <li><b>Calendar sync:</b> items you choose to sync are written into your phone's calendar. If that calendar belongs to an online account such as Google Calendar, that provider syncs it under its own privacy policy.</li>
+        <li><b>Emails to us:</b> if you write to our support address, we receive what you send, such as your email address and message.</li>
+      </ul>
+
+      <h2 id="purchases">6. Purchases</h2>
+      <p>ACE offers a Free plan and paid Pro plans (Monthly and Lifetime). Payments are processed by Google Play under <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google's privacy policy</a>. We never see your card or payment details. ACE only receives a confirmation from Google Play of which plan is active on your Google account, so it can unlock Pro features and restore them on a new phone.</p>
+
+      <h2 id="backup">7. Backups and deleting your data</h2>
+      <ul>
+        <li>If Android backup is turned on in your phone's settings, Android may include ACE's data in your device backup, which is stored in your Google account and managed by Google. You can turn this off in your phone's settings.</li>
+        <li>You can delete individual items in ACE at any time.</li>
+        <li>To delete everything, clear ACE's storage in Android settings or uninstall the app. Items already copied into your phone's calendar stay there until you delete them in the calendar.</li>
+        <li>Because we don't hold your data, there's nothing for us to delete on our side. If you emailed us and want that correspondence deleted, just ask.</li>
+      </ul>
+
+      <h2 id="security">8. Security</h2>
+      <p>Your data is kept in ACE's private app storage, protected by Android's app sandbox and your phone's lock screen and encryption. Keeping your phone locked and up to date is the best protection for it.</p>
+
+      <h2 id="children">9. Children</h2>
+      <p>ACE is not directed at children under 13, and we don't knowingly collect data from anyone. Since ACE doesn't send personal data to us, we don't receive information from children either.</p>
+
+      <h2 id="rights">10. Your choices and rights</h2>
+      <p>You're in control of your data at all times: you can view, edit and delete it inside ACE, revoke any permission in Android settings, and remove everything by uninstalling. Depending on where you live (for example under India's Digital Personal Data Protection Act, the GDPR in the EU and UK, or US state laws), you may have rights to access, correct or delete personal data. Since we don't hold your app data, you can exercise these directly on your phone. For anything else, email us.</p>
+
+      <h2 id="website">11. This website</h2>
+      <p>This site is a static page hosted on GitHub Pages. It uses no cookies, no analytics and no trackers. It saves your light or dark theme choice in your browser's local storage, which never leaves your device. The "Try it" box runs entirely in your browser and nothing you type is sent anywhere. GitHub, as the host, may log technical data such as IP addresses for security, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub's privacy statement</a>.</p>
+
+      <h2 id="changes">12. Changes to this policy</h2>
+      <p>If ACE changes in a way that affects your privacy, for example by adding a feature that uses the internet, we'll update this page and the date at the top before that version is released, and mention it in the app's "What's new" notes.</p>
+
+      <h2 id="contact">13. Contact</h2>
+      <p>Questions, requests or concerns: <a href="mailto:soldev.support@gmail.com">soldev.support@gmail.com</a>. We aim to reply within a few working days.</p>
+
+      <p class="muted" style="margin-top:2.5em">See also our <a href="terms.html">Terms of use</a>.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="./"><img src="assets/img/orb.svg" alt="" width="34" height="34"><span class="brand-font">ACE</span></a>
+        <p style="margin-top:12px;max-width:340px">A quiet personal assistant for Android. Tasks, deadlines, reminders and focus, all on your phone.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="./#features">Features</a></li>
+          <li><a href="./#pricing">Pricing</a></li>
+          <li><a href="./#news">News</a></li>
+          <li><a href="./#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support and legal</h4>
+        <ul>
+          <li><a href="mailto:soldev.support@gmail.com">soldev.support@gmail.com</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span class="year">2026</span> SolDev. All rights reserved.</span>
+      <span>Google Play is a trademark of Google LLC.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
