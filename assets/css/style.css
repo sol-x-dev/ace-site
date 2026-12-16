@@ -232,7 +232,7 @@ section { padding: 96px 0; }
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, opacity .3s ease;
 }
 .card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); box-shadow: 0 14px 40px var(--glow); }
-.card.dim { opacity: .28; }
+.feature-grid .card[hidden] { display: none; }
 .card .ico {
   width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 16px;
   background: var(--accent-soft); color: var(--accent);

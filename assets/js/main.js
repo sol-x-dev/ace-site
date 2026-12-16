@@ -4,17 +4,6 @@
   var root = document.documentElement;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Theme ---------- */
-  document.querySelectorAll(".theme-toggle").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("ace-theme", next); } catch (e) {}
-      var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute("content", next === "light" ? "#f3efe9" : "#121019");
-    });
-  });
-
   /* ---------- Header + mobile menu ---------- */
   var header = document.querySelector(".site-header");
   var onScroll = function () { if (header) header.classList.toggle("scrolled", window.scrollY > 8); };
@@ -75,7 +64,9 @@
       tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
       cards.forEach(function (c) {
         var cats = (c.getAttribute("data-cat") || "").split(" ");
-        c.classList.toggle("dim", f !== "all" && cats.indexOf(f) === -1);
+        var hide = f !== "all" && cats.indexOf(f) === -1;
+        c.hidden = hide;
+        if (!hide) c.classList.add("in");
       });
     });
   });
